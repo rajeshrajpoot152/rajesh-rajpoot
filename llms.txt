@@ -1,0 +1,35 @@
+# Rajesh Rajpoot
+
+> Principal Full-Stack Architect & Tech Lead in Ahmedabad with 13+ years of experience (since Sep 2012) building web applications, SaaS/CRM products, custom AI agents, and digital growth systems.
+
+## Canonical Profile
+- **Name:** Rajesh Rajpoot
+- **Title:** Principal Full-Stack Architect & Tech Lead
+- **Experience:** 13+ Years (13 Years 5 Months active across 9 organizations since Sep 2012)
+- **Location:** Ahmedabad, Gujarat, India
+- **Education:** B.Sc. in IT — Jiwaji University, Gwalior (2011–2013)
+- **Website:** https://rajesh-rajpoot.vercel.app/
+- **Resume:** https://rajesh-rajpoot.vercel.app/resume
+- **LinkedIn:** https://linkedin.com/in/rajesh-rajpoot
+- **Facebook:** https://www.facebook.com/RajeshRajpootIndian
+- **Email:** rajeshrshiv@gmail.com
+- **Phone / WhatsApp:** +91 8488075196 (https://wa.me/918488075196)
+
+## Core Stack
+- **Frontend, State & APIs:** React.js, Next.js, Angular / AngularJS, Blazor, OWL (Odoo), TypeScript / JavaScript, Redux Toolkit, Context API, React Query, Zustand, RESTful APIs, GraphQL, WebSockets, SSR / SSG, Micro-Frontends, Canvas API, WebAssembly
+- **Backend & Databases:** Node.js, Express.js, C# / .NET, PHP, Python, PostgreSQL, MySQL, MongoDB, Supabase, SQLite, Prisma, Drizzle ORM
+- **AI Agents & Coding Tools:** LangGraph, LangChain Agents, Hermes Agent, Custom AI Agents, Antigravity, Cursor, Codex, ChatGPT
+- **UI Systems & Product Design:** Tailwind CSS, Material-UI (MUI), Angular Material, Syncfusion, Form.io, Sass, Bootstrap, Figma, UI/UX Prototyping, Adobe Illustrator, Photoshop, Canva
+- **CMS, ERP, DevOps & Testing:** WordPress (Elementor, WooCommerce, ACF), Odoo ERP, Docker, Git / GitHub / Bitbucket, GitHub Actions, Vite / Webpack, Vercel, Jest, Cypress, React Testing Library, Jira
+- **Growth, Marketing & Domains:** SEO / AEO / GEO, Google Ads, Meta Ads, Lead Generation Systems, CRM & WhatsApp Automation, SaaS, EdTech, InsurTech, E-Commerce
+
+## Experience (9 Organizations, Sep 2012 – Present)
+- **Yashvi Global** — Frontend Tech Lead (Oct 2025 – Present, 1 yr 3 mos)
+- **TechExtensor** — Frontend Tech Lead (Jan 2025 – Apr 2025, 4 mos) — CRM Admin, SaaS TAB/PMS, IFM360
+- **Synconics Technologies (P) Ltd.** — Frontend Tech Lead (May 2024 – Jun 2024, 2 mos) — Odoo ERP
+- **KONZE** — Team Leader Frontend Developer (Jul 2022 – Apr 2024, 1 yr 10 mos) — CRM Admin, RevuPro.ai, Kondesk, Konpare, Konsign, SearchMyANZSCO
+- **Aussizz Group** — Team Leader Frontend Developer (Jan 2017 – Jun 2022, 5 yrs 6 mos) — CRM Admin, PTE/IELTS/CCL Tutorials, PTE Voucher, GetMyPolicy, OccuSearch
+- **Synergy Softwares Ltd.** — Senior Frontend & Odoo UI Developer (Apr 2015 – Dec 2016, 1 yr 9 mos)
+- **Nishuta Technolabs Pvt. Ltd.** — Web & WordPress Developer (Jul 2014 – Mar 2015, 9 mos)
+- **IMOBTREE Solutions** — Web & PHP/WordPress Developer (Jan 2013 – Jul 2014, 1 yr 7 mos)
+- **Itechcoder Software Solutions** — Web & WordPress Developer (Sep 2012 – Jan 2013, 5 mos)
