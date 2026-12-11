@@ -20,12 +20,12 @@
     <meta property="og:description"
         content="13+ years building full-stack web systems, SaaS &amp; CRM products, custom AI agents, and digital growth pipelines.">
     <meta property="og:url" content="https://rajesh-rajpoot.vercel.app/resume">
-    <meta property="og:image" content="https://i.postimg.cc/jdv8ddWp/Gemini-Generated-Image-zb4nruzb4nruzb4n.png">
+    <meta property="og:image" content="https://rajesh-rajpoot.vercel.app/Rajesh-Kumar-Rajpoot.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Rajesh Rajpoot | Bio-Data &amp; Resume (13+ Years)">
     <meta name="twitter:description"
         content="13+ years building full-stack web systems, SaaS &amp; CRM products, custom AI agents, and digital growth pipelines.">
-    <meta name="twitter:image" content="https://i.postimg.cc/jdv8ddWp/Gemini-Generated-Image-zb4nruzb4nruzb4n.png">
+    <meta name="twitter:image" content="https://rajesh-rajpoot.vercel.app/Rajesh-Kumar-Rajpoot.png">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -83,16 +83,24 @@
         @media print {
             @page {
                 size: A4;
-                margin: 10mm 12mm;
+                margin: 9mm 10mm;
+            }
+
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
             }
 
             .no-print {
                 display: none !important;
             }
 
+            html,
             body {
                 background: #ffffff !important;
                 padding: 0 !important;
+                margin: 0 !important;
+                width: 100% !important;
             }
 
             .print-sheet {
@@ -101,6 +109,73 @@
                 border-radius: 0 !important;
                 margin: 0 !important;
                 max-width: 100% !important;
+                width: 100% !important;
+                overflow: visible !important;
+            }
+
+            .print-header {
+                padding: 18px 22px !important;
+                border-radius: 10px !important;
+            }
+
+            .print-header-meta {
+                margin-top: 12px !important;
+                padding-top: 10px !important;
+            }
+
+            .print-body {
+                padding: 18px 4px 4px !important;
+                display: flex !important;
+                flex-direction: column !important;
+                gap: 16px !important;
+            }
+
+            .print-body > * + * {
+                margin-top: 0 !important;
+            }
+
+            .print-skills-grid {
+                display: grid !important;
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+                gap: 10px !important;
+            }
+
+            .print-skills-span {
+                grid-column: span 2 / span 2 !important;
+            }
+
+            .print-exp-list {
+                display: flex !important;
+                flex-direction: column !important;
+                gap: 10px !important;
+            }
+
+            .print-exp-list > * + * {
+                margin-top: 0 !important;
+            }
+
+            .print-card {
+                padding: 10px 13px !important;
+            }
+
+            .print-footer-grid {
+                display: grid !important;
+                grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
+                gap: 12px !important;
+                padding-top: 4px !important;
+            }
+
+            .print-footer-main {
+                grid-column: span 8 / span 8 !important;
+            }
+
+            .print-footer-edu {
+                grid-column: span 4 / span 4 !important;
+            }
+
+            h2 {
+                break-after: avoid;
+                page-break-after: avoid;
             }
 
             .avoid-break {
@@ -111,22 +186,22 @@
     </style>
 </head>
 
-<body class="bg-[#F5F6F8] text-[#0F172A] antialiased py-8 px-4 sm:px-6">
+<body class="bg-[#F5F6F8] text-[#0F172A] antialiased py-4 sm:py-8 px-3 sm:px-6">
 
-    <div class="max-w-4xl mx-auto mb-6 flex items-center justify-between gap-3 no-print">
+    <div class="max-w-4xl mx-auto mb-4 sm:mb-6 flex items-center justify-between gap-3 sticky top-3 z-40 bg-white/95 backdrop-blur-md border border-slate-200 sm:border-none sm:bg-transparent sm:backdrop-blur-none sm:static px-3 py-2.5 sm:p-0 rounded-2xl shadow-sm sm:shadow-none no-print">
         <a href="index.html"
-            class="inline-flex items-center gap-2 text-sm font-bold text-[#0F172A] hover:text-[#2563EB] transition">
+            class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#0F172A] hover:text-[#2563EB] transition">
             <i class="fa-solid fa-arrow-left"></i> Back to Profile
         </a>
         <button onclick="window.print()" type="button"
-            class="bg-[#2563EB] text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-blue-700 transition shadow-sm inline-flex items-center gap-2">
+            class="bg-[#2563EB] text-white px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-bold hover:bg-blue-700 transition shadow-sm inline-flex items-center gap-2">
             <i class="fa-solid fa-print"></i> Print / Save PDF
         </button>
     </div>
 
-    <main class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden print-sheet">
+    <main class="max-w-4xl mx-auto bg-white rounded-2xl sm:rounded-3xl shadow-xl border border-slate-200 overflow-hidden print-sheet">
 
-        <header class="bg-[#0F172A] text-white px-8 py-9 md:px-12 md:py-10 border-b-4 border-[#2563EB]">
+        <header class="bg-[#0F172A] text-white px-5 py-6 sm:px-8 sm:py-9 md:px-12 md:py-10 border-b-4 border-[#2563EB] print-header">
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                 <div>
                     <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight text-white">Rajesh Rajpoot</h1>
@@ -140,7 +215,7 @@
                 </span>
             </div>
 
-            <div class="flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-slate-300 mt-6 pt-5 border-t border-slate-800">
+            <div class="flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-slate-300 mt-6 pt-5 border-t border-slate-800 print-header-meta">
                 <span class="inline-flex items-center gap-1.5">
                     <i class="fa-solid fa-location-dot text-blue-400"></i> Ahmedabad, Gujarat, India
                 </span>
@@ -169,7 +244,7 @@
             </div>
         </header>
 
-        <div class="p-8 md:p-12 space-y-9">
+        <div class="p-5 sm:p-8 md:p-12 space-y-7 sm:space-y-9 print-body">
 
             <section class="avoid-break">
                 <h2 class="text-xs font-extrabold uppercase tracking-widest text-[#2563EB] mb-3 flex items-center gap-2">
@@ -202,12 +277,12 @@
                 </div>
             </section>
 
-            <section class="avoid-break">
+            <section>
                 <h2 class="text-xs font-extrabold uppercase tracking-widest text-[#2563EB] border-b border-slate-200 pb-2 mb-4 flex items-center gap-2">
                     <span class="w-2 h-2 rounded-full bg-[#2563EB]"></span> Core Skills
                 </h2>
-                <div class="grid md:grid-cols-2 gap-4 text-xs leading-relaxed">
-                    <div class="rounded-xl bg-[#F5F6F8] border border-slate-200 p-4">
+                <div class="grid md:grid-cols-2 gap-4 text-xs leading-relaxed print-skills-grid">
+                    <div class="avoid-break print-card rounded-xl bg-[#F5F6F8] border border-slate-200 p-4">
                         <div class="font-extrabold text-[#2563EB] uppercase tracking-wider text-[11px] mb-1.5">Frontend &amp; Architecture</div>
                         <p class="text-slate-700">
                             React.js, Next.js, Angular / AngularJS, Blazor, OWL, TypeScript / JavaScript, Redux
@@ -217,7 +292,7 @@
                         </p>
                     </div>
 
-                    <div class="rounded-xl bg-[#F5F6F8] border border-slate-200 p-4">
+                    <div class="avoid-break print-card rounded-xl bg-[#F5F6F8] border border-slate-200 p-4">
                         <div class="font-extrabold text-[#2563EB] uppercase tracking-wider text-[11px] mb-1.5">Backend &amp; Databases</div>
                         <p class="text-slate-700">
                             Node.js, Express.js, C# / .NET, PHP, Python, PostgreSQL, MySQL, MongoDB, Supabase, SQLite,
@@ -225,7 +300,7 @@
                         </p>
                     </div>
 
-                    <div class="rounded-xl bg-blue-50/70 border border-blue-200 p-4">
+                    <div class="avoid-break print-card rounded-xl bg-blue-50/70 border border-blue-200 p-4">
                         <div class="font-extrabold text-[#2563EB] uppercase tracking-wider text-[11px] mb-1.5">AI Agents &amp; Coding Tools</div>
                         <p class="text-slate-700">
                             LangGraph, LangChain Agents, Hermes Agent, Custom AI Agents, Antigravity, Cursor, Codex,
@@ -233,7 +308,7 @@
                         </p>
                     </div>
 
-                    <div class="rounded-xl bg-[#F5F6F8] border border-slate-200 p-4">
+                    <div class="avoid-break print-card rounded-xl bg-[#F5F6F8] border border-slate-200 p-4">
                         <div class="font-extrabold text-[#2563EB] uppercase tracking-wider text-[11px] mb-1.5">CMS, ERP, DevOps &amp; Quality</div>
                         <p class="text-slate-700">
                             WordPress (Elementor, WooCommerce, ACF), Odoo ERP, Docker, Git / GitHub / Bitbucket, GitHub
@@ -241,7 +316,7 @@
                         </p>
                     </div>
 
-                    <div class="md:col-span-2 rounded-xl bg-[#F5F6F8] border border-slate-200 p-4">
+                    <div class="avoid-break print-card md:col-span-2 print-skills-span rounded-xl bg-[#F5F6F8] border border-slate-200 p-4">
                         <div class="font-extrabold text-[#2563EB] uppercase tracking-wider text-[11px] mb-1.5">Digital Growth &amp; Product Design</div>
                         <p class="text-slate-700">
                             Technical SEO / AEO / GEO, Google Ads, Meta Ads, Lead Generation Systems, CRM &amp; WhatsApp
@@ -256,11 +331,11 @@
                     <span class="w-2 h-2 rounded-full bg-[#2563EB]"></span> Experience (9 Organizations &bull; Sep 2012 &ndash; Present)
                 </h2>
 
-                <div class="space-y-4 text-xs leading-relaxed">
-                    <article class="avoid-break rounded-xl bg-blue-50/70 border border-blue-200 border-l-4 border-l-[#2563EB] p-4 sm:p-5">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                <div class="space-y-4 text-xs leading-relaxed print-exp-list">
+                    <article class="avoid-break print-card rounded-xl bg-blue-50/70 border border-blue-200 border-l-4 border-l-[#2563EB] p-4 sm:p-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
                             <h3 class="font-extrabold text-[#0F172A] text-sm">Frontend Tech Lead &bull; Yashvi Global (Ahmedabad)</h3>
-                            <span class="text-[#2563EB] text-[11px] font-extrabold bg-white border border-blue-200 px-2.5 py-0.5 rounded-full w-fit">
+                            <span class="text-[#2563EB] text-[11px] font-extrabold bg-white border border-blue-200 px-2.5 py-0.5 rounded-full w-fit whitespace-nowrap shrink-0">
                                 Oct 2025 &ndash; Present (1 yr 3 mos)
                             </span>
                         </div>
@@ -271,10 +346,10 @@
                         </p>
                     </article>
 
-                    <article class="avoid-break rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                    <article class="avoid-break print-card rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
                             <h3 class="font-bold text-[#0F172A] text-sm">Frontend Tech Lead &bull; TechExtensor (Ahmedabad)</h3>
-                            <span class="text-slate-600 text-[11px] font-semibold">Jan 2025 &ndash; Apr 2025 (4 mos)</span>
+                            <span class="text-slate-600 text-[11px] font-semibold whitespace-nowrap shrink-0">Jan 2025 &ndash; Apr 2025 (4 mos)</span>
                         </div>
                         <p class="text-slate-700">
                             Built enterprise web interfaces using Blazor, Syncfusion, Form.io, AngularJS, Angular
@@ -289,10 +364,10 @@
                         </div>
                     </article>
 
-                    <article class="avoid-break rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                    <article class="avoid-break print-card rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
                             <h3 class="font-bold text-[#0F172A] text-sm">Frontend Tech Lead &bull; Synconics Technologies (P) Ltd. (Ahmedabad)</h3>
-                            <span class="text-slate-600 text-[11px] font-semibold">May 2024 &ndash; Jun 2024 (2 mos)</span>
+                            <span class="text-slate-600 text-[11px] font-semibold whitespace-nowrap shrink-0">May 2024 &ndash; Jun 2024 (2 mos)</span>
                         </div>
                         <p class="text-slate-700">
                             Customized Odoo ERP components with React, AngularJS, Python, and .NET MVC; improved load
@@ -300,10 +375,10 @@
                         </p>
                     </article>
 
-                    <article class="avoid-break rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                    <article class="avoid-break print-card rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
                             <h3 class="font-bold text-[#0F172A] text-sm">Team Leader Frontend Developer &bull; KONZE (Ahmedabad)</h3>
-                            <span class="text-slate-600 text-[11px] font-semibold">Jul 2022 &ndash; Apr 2024 (1 yr 10 mos)</span>
+                            <span class="text-slate-600 text-[11px] font-semibold whitespace-nowrap shrink-0">Jul 2022 &ndash; Apr 2024 (1 yr 10 mos)</span>
                         </div>
                         <p class="text-slate-700">
                             Led frontend architecture, R&amp;D, Core Web Vitals optimization, and SEO/Google Ads
@@ -334,10 +409,10 @@
                         </div>
                     </article>
 
-                    <article class="avoid-break rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                    <article class="avoid-break print-card rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
                             <h3 class="font-bold text-[#0F172A] text-sm">Team Leader Frontend Developer &bull; Aussizz Group (Ahmedabad)</h3>
-                            <span class="text-slate-600 text-[11px] font-semibold">Jan 2017 &ndash; Jun 2022 (5 yrs 6 mos)</span>
+                            <span class="text-slate-600 text-[11px] font-semibold whitespace-nowrap shrink-0">Jan 2017 &ndash; Jun 2022 (5 yrs 6 mos)</span>
                         </div>
                         <p class="text-slate-700">
                             Built enterprise web systems and Node.js/Express APIs with React, AngularJS, WordPress, C#,
@@ -372,10 +447,10 @@
                         </div>
                     </article>
 
-                    <article class="avoid-break rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                    <article class="avoid-break print-card rounded-xl bg-[#F5F6F8] border border-slate-200 p-4 sm:p-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
                             <h3 class="font-bold text-[#0F172A] text-sm">Early &amp; Mid-Career Web Engineering (Ahmedabad)</h3>
-                            <span class="text-slate-600 text-[11px] font-semibold">Sep 2012 &ndash; Dec 2016 (4 yrs 4 mos)</span>
+                            <span class="text-slate-600 text-[11px] font-semibold whitespace-nowrap shrink-0">Sep 2012 &ndash; Dec 2016 (4 yrs 4 mos)</span>
                         </div>
                         <p class="text-slate-700">
                             <strong>Synergy Softwares Ltd.</strong> (Apr 2015&ndash;Dec 2016: Odoo ERP, OWL, Tailwind
@@ -388,8 +463,8 @@
                 </div>
             </section>
 
-            <section class="avoid-break grid sm:grid-cols-12 gap-5 pt-2">
-                <div class="sm:col-span-8 rounded-2xl bg-[#0F172A] text-white p-5">
+            <section class="avoid-break grid sm:grid-cols-12 gap-5 pt-2 print-footer-grid">
+                <div class="sm:col-span-8 print-footer-main rounded-2xl bg-[#0F172A] text-white p-5 print-card">
                     <h2 class="text-[11px] font-extrabold uppercase tracking-widest text-blue-400 mb-2">
                         Flagship Platforms &amp; Impact
                     </h2>
@@ -407,7 +482,7 @@
                     </p>
                 </div>
 
-                <div class="sm:col-span-4 rounded-2xl bg-[#F5F6F8] border border-slate-200 p-5 flex flex-col justify-center">
+                <div class="sm:col-span-4 print-footer-edu rounded-2xl bg-[#F5F6F8] border border-slate-200 p-5 print-card flex flex-col justify-center">
                     <h2 class="text-[11px] font-extrabold uppercase tracking-widest text-[#2563EB] mb-1">Education</h2>
                     <p class="font-bold text-sm text-[#0F172A]">B.Sc. in IT</p>
                     <p class="text-xs text-slate-600 mt-0.5">Jiwaji University, Gwalior &bull; 2011&ndash;2013</p>

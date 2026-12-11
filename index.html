@@ -3,7 +3,10 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0F172A">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="google-site-verification" content="GexR-VGxaoQ_px085bwzaeDGyhUlkbCeN1YY1CKmuT4" />
     <title>Rajesh Rajpoot | Principal Full-Stack Architect &amp; Tech Lead (13+ Years, Ahmedabad)</title>
     <link rel="canonical" href="https://rajesh-rajpoot.vercel.app/">
@@ -21,12 +24,12 @@
     <meta property="og:description"
         content="13+ years across 9 IT teams building full-stack web systems, SaaS &amp; CRM platforms, custom AI agents (LangGraph, LangChain, Hermes Agent), and digital growth systems.">
     <meta property="og:url" content="https://rajesh-rajpoot.vercel.app/">
-    <meta property="og:image" content="https://i.postimg.cc/jdv8ddWp/Gemini-Generated-Image-zb4nruzb4nruzb4n.png">
+    <meta property="og:image" content="https://rajesh-rajpoot.vercel.app/Rajesh-Kumar-Rajpoot.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Rajesh Rajpoot | Principal Full-Stack Architect &amp; Tech Lead (13+ Years)">
     <meta name="twitter:description"
         content="13+ years across 9 IT teams building full-stack web systems, SaaS &amp; CRM platforms, custom AI agents, and digital growth systems.">
-    <meta name="twitter:image" content="https://i.postimg.cc/jdv8ddWp/Gemini-Generated-Image-zb4nruzb4nruzb4n.png">
+    <meta name="twitter:image" content="https://rajesh-rajpoot.vercel.app/Rajesh-Kumar-Rajpoot.png">
 
     <script type="application/ld+json">
     {
@@ -75,7 +78,7 @@
           "name": "Rajesh Rajpoot",
           "url": "https://rajesh-rajpoot.vercel.app/",
           "mainEntityOfPage": "https://rajesh-rajpoot.vercel.app/",
-          "image": "https://i.postimg.cc/jdv8ddWp/Gemini-Generated-Image-zb4nruzb4nruzb4n.png",
+          "image": "https://rajesh-rajpoot.vercel.app/Rajesh-Kumar-Rajpoot.png",
           "jobTitle": "Principal Full-Stack Architect & Tech Lead",
           "description": "Principal Full-Stack Architect and Tech Lead in Ahmedabad with 13+ years of active experience (since Sep 2012) across 9 IT teams building web software, custom AI agents, and digital growth systems.",
           "email": "mailto:rajeshrshiv@gmail.com",
@@ -131,12 +134,16 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        html {
+        html,
+        body {
             scroll-behavior: smooth;
+            overflow-x: hidden;
+            max-width: 100%;
         }
 
         body {
             font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
         }
 
         h1,
@@ -145,24 +152,48 @@
         h4 {
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .app-touch {
+            transition: transform 0.15s ease;
+        }
+
+        .app-touch:active {
+            transform: scale(0.98);
+        }
+
+        .safe-bottom {
+            padding-bottom: env(safe-area-inset-bottom, 0px);
+        }
     </style>
 </head>
 
-<body class="bg-white text-[#0F172A] antialiased selection:bg-blue-100 selection:text-[#2563EB]">
+<body id="top" class="bg-white text-[#0F172A] antialiased selection:bg-blue-100 selection:text-[#2563EB] pb-16 md:pb-0">
 
     <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <a href="index.html" class="flex items-center gap-2.5">
+            <div class="flex justify-between items-center h-14 md:h-16">
+                <a href="index.html" class="flex items-center gap-2.5 app-touch">
                     <div
-                        class="bg-[#0F172A] text-white w-9 h-9 flex items-center justify-center rounded-lg font-extrabold text-xs tracking-tight">
+                        class="bg-[#0F172A] text-white w-9 h-9 flex items-center justify-center rounded-xl font-extrabold text-xs tracking-tight shadow-sm">
                         RR</div>
-                    <span class="font-extrabold text-base text-[#0F172A] tracking-tight">Rajesh Rajpoot</span>
+                    <div>
+                        <span class="font-extrabold text-sm md:text-base text-[#0F172A] tracking-tight block leading-tight">Rajesh Rajpoot</span>
+                        <span class="md:hidden text-[10px] font-semibold text-[#2563EB] block leading-tight">Tech Lead &bull; 13+ Yrs</span>
+                    </div>
                 </a>
 
-                <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-xs font-semibold text-slate-600">
+                <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-xs font-semibold text-slate-600">
                     <a href="#companies" class="hover:text-[#2563EB] transition">Companies</a>
-                    <a href="#focus" class="hover:text-[#2563EB] transition">Architecture</a>
+                    <a href="#case-studies" class="hover:text-[#2563EB] transition">Case Studies</a>
                     <a href="#skills" class="hover:text-[#2563EB] transition">Skills</a>
                     <a href="#projects" class="hover:text-[#2563EB] transition">Projects</a>
                     <a href="#work-history" class="hover:text-[#2563EB] transition">Experience</a>
@@ -176,16 +207,22 @@
                     </a>
                 </div>
 
-                <button id="menu-btn" type="button" aria-label="Toggle Menu"
-                    class="md:hidden text-[#0F172A] p-2 rounded-lg hover:bg-slate-100 transition">
-                    <i class="fa-solid fa-bars text-lg"></i>
-                </button>
+                <div class="flex md:hidden items-center gap-2">
+                    <button type="button" onclick="openConnectSheet()"
+                        class="app-touch bg-[#2563EB] text-white px-3.5 py-1.5 rounded-full text-xs font-bold inline-flex items-center gap-1.5 shadow-sm">
+                        <i class="fa-solid fa-phone text-[10px]"></i> Connect
+                    </button>
+                    <button id="menu-btn" type="button" aria-label="Toggle Menu"
+                        class="app-touch text-[#0F172A] w-9 h-9 flex items-center justify-center rounded-xl bg-[#F5F6F8] border border-slate-200 transition">
+                        <i class="fa-solid fa-bars text-base"></i>
+                    </button>
+                </div>
             </div>
 
             <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-slate-100">
                 <div class="flex flex-col space-y-3 pt-4 text-sm font-semibold text-slate-700">
                     <a href="#companies" class="hover:text-[#2563EB]">Companies</a>
-                    <a href="#focus" class="hover:text-[#2563EB]">Architecture</a>
+                    <a href="#case-studies" class="hover:text-[#2563EB]">Case Studies</a>
                     <a href="#skills" class="hover:text-[#2563EB]">Skills</a>
                     <a href="#projects" class="hover:text-[#2563EB]">Projects</a>
                     <a href="#work-history" class="hover:text-[#2563EB]">Experience</a>
@@ -199,66 +236,77 @@
         </div>
     </header>
 
-    <main>
-        <section class="relative pt-28 pb-16 lg:pt-32 lg:pb-20 bg-white overflow-hidden">
-            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
-                <div class="lg:col-span-7 text-center lg:text-left order-2 lg:order-1">
+    <main class="overflow-x-hidden">
+        <section class="relative pt-20 pb-12 lg:pt-32 lg:pb-20 bg-white overflow-hidden">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+                <div class="lg:col-span-7 min-w-0 text-center lg:text-left order-2 lg:order-1">
                     <span
-                        class="inline-flex items-center gap-2 bg-[#F5F6F8] border border-slate-200 text-[#0F172A] px-3.5 py-1.5 rounded-full text-xs font-bold mb-6">
+                        class="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 max-w-full bg-[#F5F6F8] border border-slate-200 text-[#0F172A] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-bold mb-4 lg:mb-6">
                         <span class="w-2 h-2 rounded-full bg-[#2563EB]"></span>
                         13+ Years Experience &bull; Ahmedabad, India &bull; B.Sc. in IT
                     </span>
 
-                    <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-[#0F172A] tracking-tight leading-[1.08] mb-4">
+                    <h1 class="text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-[#0F172A] tracking-tight leading-[1.08] mb-3.5 lg:mb-4">
                         I&rsquo;m Rajesh Rajpoot,<br>
                         <span class="text-[#2563EB]">Principal Architect &amp; Tech Lead.</span>
                     </h1>
 
-                    <p class="text-base text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0 mb-4 lg:mb-5">
                         Since September 2012, I have led frontend and full-stack engineering across 9 IT teams in
-                        Ahmedabad—shipping SaaS products, 15+ Admin CRMs, Odoo ERP systems, custom AI agents, and
-                        SEO-driven growth pipelines.
+                        Ahmedabad—delivering SaaS platforms, 15+ Admin CRMs, Odoo ERP systems, custom AI agents, and
+                        up to 40% faster Core Web Vitals for Indian and global product teams.
                     </p>
 
-                    <div class="flex flex-wrap gap-3 justify-center lg:justify-start">
+                    <div class="flex flex-wrap items-center gap-2 justify-center lg:justify-start mb-6 lg:mb-7 text-[11px] font-bold text-slate-600">
+                        <span class="bg-[#F5F6F8] border border-slate-200 px-3 py-1 rounded-full">SaaS &amp; Admin CRMs</span>
+                        <span class="bg-[#F5F6F8] border border-slate-200 px-3 py-1 rounded-full">EdTech &amp; InsurTech</span>
+                        <span class="bg-[#F5F6F8] border border-slate-200 px-3 py-1 rounded-full">Custom AI Agents</span>
+                        <span class="bg-[#F5F6F8] border border-slate-200 px-3 py-1 rounded-full">India &bull; Australia &bull; Global Products</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-2.5 sm:gap-3 justify-center lg:justify-start">
                         <a href="resume.html"
-                            class="bg-[#2563EB] text-white px-7 py-3 rounded-full text-sm font-bold hover:bg-blue-700 transition shadow-sm inline-flex items-center gap-2">
+                            class="app-touch bg-[#2563EB] text-white px-5 sm:px-7 py-3 rounded-2xl sm:rounded-full text-xs sm:text-sm font-bold hover:bg-blue-700 transition shadow-sm inline-flex items-center justify-center gap-2">
                             View Resume <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
+                        <a href="resume.html?print=1"
+                            class="app-touch bg-white border border-slate-300 text-[#0F172A] px-5 sm:px-6 py-3 rounded-2xl sm:rounded-full text-xs sm:text-sm font-bold hover:border-[#2563EB] hover:text-[#2563EB] transition inline-flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-file-pdf text-[#2563EB]"></i> Save PDF
+                        </a>
                         <a href="#work-history"
-                            class="bg-[#0F172A] text-white px-7 py-3 rounded-full text-sm font-bold hover:bg-slate-800 transition inline-flex items-center gap-2">
+                            class="col-span-2 sm:col-span-1 app-touch bg-[#0F172A] text-white px-6 py-3 rounded-2xl sm:rounded-full text-xs sm:text-sm font-bold hover:bg-slate-800 transition inline-flex items-center justify-center gap-2">
                             9-Company Timeline
                         </a>
                     </div>
 
-                    <div class="flex flex-wrap items-center gap-3 justify-center lg:justify-start mt-5 text-xs font-bold">
+                    <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 justify-center lg:justify-start mt-4 sm:mt-5 text-xs font-bold">
                         <a href="tel:+918488075196"
-                            class="inline-flex items-center gap-1.5 bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] text-[#0F172A] hover:text-[#2563EB] px-3.5 py-1.5 rounded-full transition">
+                            class="app-touch inline-flex items-center gap-1.5 bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] text-[#0F172A] hover:text-[#2563EB] px-3.5 py-2 sm:py-1.5 rounded-full transition">
                             <i class="fa-solid fa-phone text-[#2563EB]"></i> +91 8488075196
                         </a>
                         <a href="https://wa.me/918488075196" target="_blank" rel="noopener noreferrer"
-                            class="inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 px-3.5 py-1.5 rounded-full transition">
-                            <i class="fa-brands fa-whatsapp text-emerald-600 text-sm"></i> WhatsApp Message
+                            class="app-touch inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 px-3.5 py-2 sm:py-1.5 rounded-full transition">
+                            <i class="fa-brands fa-whatsapp text-emerald-600 text-sm"></i> WhatsApp
                         </a>
                         <button type="button" onclick="downloadVCard()"
-                            class="inline-flex items-center gap-1.5 bg-white border border-slate-300 hover:border-[#2563EB] text-[#0F172A] hover:text-[#2563EB] px-3.5 py-1.5 rounded-full transition">
+                            class="app-touch inline-flex items-center gap-1.5 bg-white border border-slate-300 hover:border-[#2563EB] text-[#0F172A] hover:text-[#2563EB] px-3.5 py-2 sm:py-1.5 rounded-full transition">
                             <i class="fa-solid fa-address-card text-[#2563EB]"></i> Save Contact
                         </button>
                     </div>
                 </div>
 
-                <div class="lg:col-span-5 flex justify-center lg:justify-end order-1 lg:order-2">
-                    <div class="relative w-72 sm:w-80 flex items-center justify-center">
+                <div class="lg:col-span-5 min-w-0 flex justify-center lg:justify-end order-1 lg:order-2">
+                    <div class="relative w-44 sm:w-72 lg:w-80 flex items-center justify-center">
                         <div aria-hidden="true"
                             class="hidden sm:block absolute inset-x-0 top-6 text-center font-extrabold text-5xl tracking-tight text-slate-200/80 select-none leading-none">
                             FULL-STACK<br>ARCHITECT
                         </div>
-                        <div class="relative z-10 w-64 sm:w-72 rounded-3xl overflow-hidden border-2 border-slate-200 bg-[#F5F6F8] shadow-xl">
-                            <img src="https://i.postimg.cc/jdv8ddWp/Gemini-Generated-Image-zb4nruzb4nruzb4n.png"
+                        <div class="relative z-10 w-44 sm:w-64 lg:w-72 rounded-3xl overflow-hidden border-2 border-slate-200 bg-[#F5F6F8] shadow-xl">
+                            <img src="Rajesh-Kumar-Rajpoot.png"
                                 alt="Rajesh Rajpoot - Principal Full-Stack Architect and Tech Lead in Ahmedabad"
                                 width="400" height="440" fetchpriority="high" decoding="async"
                                 onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');"
-                                class="w-full aspect-[4/4.4] object-cover">
+                                class="w-full aspect-[4/4.4] object-cover object-top">
                             <div
                                 class="hidden w-full h-80 bg-[#0F172A] text-white flex items-center justify-center font-extrabold text-5xl">
                                 RR
@@ -387,15 +435,18 @@
             </div>
         </section>
 
-        <section id="focus" class="scroll-mt-24 py-14 bg-[#F5F6F8] border-b border-slate-200/80">
+        <section id="focus" class="scroll-mt-24 py-12 sm:py-14 bg-[#F5F6F8] border-b border-slate-200/80">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="mb-9">
-                    <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Core Architectural Depth</span>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F172A] mt-1">How I Engineer Production Systems</h2>
+                <div class="flex items-end justify-between gap-4 mb-6 sm:mb-9">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Core Architectural Depth</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F172A] mt-1">How I Engineer Production Systems</h2>
+                    </div>
+                    <span class="sm:hidden text-[11px] font-bold text-[#2563EB] shrink-0">Swipe &rarr;</span>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                    <div class="bg-white rounded-2xl p-6 border border-slate-200">
+                <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 -mx-4 px-4 pb-2 sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-5 sm:overflow-visible sm:mx-0 sm:px-0 sm:pb-0 no-scrollbar">
+                    <div class="w-[78vw] max-w-[300px] shrink-0 snap-start sm:w-auto sm:max-w-none bg-white rounded-2xl p-6 border border-slate-200">
                         <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center text-lg mb-4">
                             <i class="fa-solid fa-layer-group"></i>
                         </div>
@@ -406,7 +457,7 @@
                         </p>
                     </div>
 
-                    <div class="bg-white rounded-2xl p-6 border border-slate-200">
+                    <div class="w-[78vw] max-w-[300px] shrink-0 snap-start sm:w-auto sm:max-w-none bg-white rounded-2xl p-6 border border-slate-200">
                         <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center text-lg mb-4">
                             <i class="fa-solid fa-database"></i>
                         </div>
@@ -417,7 +468,7 @@
                         </p>
                     </div>
 
-                    <div class="bg-white rounded-2xl p-6 border border-slate-200">
+                    <div class="w-[78vw] max-w-[300px] shrink-0 snap-start sm:w-auto sm:max-w-none bg-white rounded-2xl p-6 border border-slate-200">
                         <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center text-lg mb-4">
                             <i class="fa-solid fa-robot"></i>
                         </div>
@@ -428,7 +479,7 @@
                         </p>
                     </div>
 
-                    <div class="bg-white rounded-2xl p-6 border border-slate-200">
+                    <div class="w-[78vw] max-w-[300px] shrink-0 snap-start sm:w-auto sm:max-w-none bg-white rounded-2xl p-6 border border-slate-200">
                         <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center text-lg mb-4">
                             <i class="fa-solid fa-chart-line"></i>
                         </div>
@@ -478,16 +529,114 @@
             </div>
         </section>
 
-        <section id="skills" class="scroll-mt-24 py-16 bg-[#F5F6F8] border-b border-slate-200/80">
+        <section id="case-studies" class="scroll-mt-24 py-12 sm:py-16 bg-[#F5F6F8] border-b border-slate-200/80">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="mb-10">
-                    <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Technical Stack</span>
-                    <h2 class="text-3xl font-extrabold text-[#0F172A] mt-1">Core Engineering &amp; Growth Skills</h2>
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-7 sm:mb-10">
+                    <div class="flex items-end justify-between gap-4">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Proof of Delivery</span>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F172A] mt-1">Architecture Case Studies &amp; Outcomes</h2>
+                        </div>
+                        <span class="lg:hidden text-[11px] font-bold text-[#2563EB] shrink-0">Swipe &rarr;</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 max-w-md">
+                        How real product challenges across Indian and international markets were translated into
+                        measurable speed, scalability, and operational results.
+                    </p>
                 </div>
 
-                <div class="grid md:grid-cols-2 gap-8">
-                    <div class="bg-white rounded-3xl p-7 border border-slate-200 space-y-6">
-                        <div class="border-b border-slate-100 pb-4">
+                <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 -mx-4 px-4 pb-2 lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible lg:mx-0 lg:px-0 lg:pb-0 no-scrollbar">
+                    <article class="w-[85vw] max-w-[340px] shrink-0 snap-start lg:w-auto lg:max-w-none bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#2563EB] bg-blue-50 px-3 py-1 rounded-full">
+                                    Global SaaS &amp; InsurTech
+                                </span>
+                                <span class="text-[11px] font-semibold text-slate-500">KONZE</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-[#0F172A] mb-3">
+                                Multi-Product SaaS, E-Sign &amp; Comparison Suite
+                            </h3>
+                            <div class="space-y-2.5 text-xs text-slate-600 leading-relaxed">
+                                <p><strong class="text-[#0F172A]">Scope:</strong> Led frontend architecture, R&amp;D, and Core Web Vitals optimization across Kondesk, Konpare, Konsign, SearchMyANZSCO, RevuPro.ai, and Admin CRMs.</p>
+                                <p><strong class="text-[#0F172A]">Stack:</strong> Angular, React, Tailwind CSS, Material-UI (MUI), C#, .NET, and Technical SEO / Google Ads alignment.</p>
+                                <p><strong class="text-[#0F172A]">Outcome:</strong> Faster page loads across global user traffic, consistent design systems, and stronger search visibility for Australian &amp; global audiences.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-slate-100 text-[11px] font-bold">
+                            <a href="https://www.kondesk.com" target="_blank" rel="noopener noreferrer" class="text-[#2563EB] hover:underline">Kondesk</a>
+                            <span class="text-slate-300">&bull;</span>
+                            <a href="https://www.konpare.online" target="_blank" rel="noopener noreferrer" class="text-[#2563EB] hover:underline">Konpare</a>
+                            <span class="text-slate-300">&bull;</span>
+                            <a href="https://konsign.com" target="_blank" rel="noopener noreferrer" class="text-[#2563EB] hover:underline">Konsign</a>
+                        </div>
+                    </article>
+
+                    <article class="w-[85vw] max-w-[340px] shrink-0 snap-start lg:w-auto lg:max-w-none bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#2563EB] bg-blue-50 px-3 py-1 rounded-full">
+                                    EdTech &amp; High-Traffic Portals
+                                </span>
+                                <span class="text-[11px] font-semibold text-slate-500">Aussizz Group</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-[#0F172A] mb-3">
+                                Enterprise Portals, Shared UI Library &amp; Team Scale
+                            </h3>
+                            <div class="space-y-2.5 text-xs text-slate-600 leading-relaxed">
+                                <p><strong class="text-[#0F172A]">Scope:</strong> Built enterprise web systems and APIs for PTE/IELTS/CCL Tutorials, PTE Voucher, GetMyPolicy, OccuSearch, and internal CRM Admin tools.</p>
+                                <p><strong class="text-[#0F172A]">Stack:</strong> React, AngularJS, Node.js, Express, WordPress, C#, and .NET with a reusable shared UI component library.</p>
+                                <p><strong class="text-[#0F172A]">Outcome:</strong> Mentored 10+ engineers, standardized UI delivery across multiple live portals, and supported high daily international user traffic.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-slate-100 text-[11px] font-bold">
+                            <a href="https://www.ptetutorials.com/" target="_blank" rel="noopener noreferrer" class="text-[#2563EB] hover:underline">PTE Tutorials</a>
+                            <span class="text-slate-300">&bull;</span>
+                            <a href="https://getmypolicy.online/" target="_blank" rel="noopener noreferrer" class="text-[#2563EB] hover:underline">GetMyPolicy</a>
+                            <span class="text-slate-300">&bull;</span>
+                            <a href="https://www.aussizzgroup.com/occusearch" target="_blank" rel="noopener noreferrer" class="text-[#2563EB] hover:underline">OccuSearch</a>
+                        </div>
+                    </article>
+
+                    <article class="w-[85vw] max-w-[340px] shrink-0 snap-start lg:w-auto lg:max-w-none bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#2563EB] bg-blue-50 px-3 py-1 rounded-full">
+                                    Full-Stack &amp; AI Automation
+                                </span>
+                                <span class="text-[11px] font-semibold text-slate-500">Yashvi Global &bull; TechExtensor</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-[#0F172A] mb-3">
+                                Modern Web Systems, Enterprise PMS &amp; AI Agents
+                            </h3>
+                            <div class="space-y-2.5 text-xs text-slate-600 leading-relaxed">
+                                <p><strong class="text-[#0F172A]">Scope:</strong> Leading full-stack web delivery, enterprise interfaces (IFM360, SaaS TAB/PMS, CRM Admin), stateful AI agents, and SEO/CRM automation.</p>
+                                <p><strong class="text-[#0F172A]">Stack:</strong> Next.js, React, Blazor, Syncfusion, Node.js, PostgreSQL, WordPress/WooCommerce, LangGraph, LangChain Agents, and Hermes Agent.</p>
+                                <p><strong class="text-[#0F172A]">Outcome:</strong> Unified frontend speed, backend reliability, AI-assisted workflows, and measurable lead generation pipelines.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-slate-100 text-[11px] font-bold">
+                            <a href="https://ifm360.com" target="_blank" rel="noopener noreferrer" class="text-[#2563EB] hover:underline">IFM360</a>
+                            <span class="text-slate-300">&bull;</span>
+                            <span class="text-slate-500">CRM Admin</span>
+                            <span class="text-slate-300">&bull;</span>
+                            <span class="text-slate-500">AI Agent Workflows</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="scroll-mt-24 py-12 sm:py-16 bg-white border-b border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-7 sm:mb-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Technical Stack</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F172A] mt-1">Core Engineering &amp; Growth Skills</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-5 sm:gap-8">
+                    <div class="bg-[#F5F6F8] rounded-3xl p-6 sm:p-7 border border-slate-200 space-y-5 sm:space-y-6">
+                        <div class="border-b border-slate-200/80 pb-4">
                             <h3 class="text-sm font-extrabold uppercase tracking-wider text-[#2563EB] mb-2">Frontend, State &amp; APIs</h3>
                             <p class="text-sm text-slate-700 leading-relaxed">
                                 React.js, Next.js, Angular / AngularJS, Blazor, OWL (Odoo), TypeScript / JavaScript,
@@ -513,8 +662,8 @@
                         </div>
                     </div>
 
-                    <div class="bg-white rounded-3xl p-7 border border-slate-200 space-y-6">
-                        <div class="border-b border-slate-100 pb-4">
+                    <div class="bg-[#F5F6F8] rounded-3xl p-6 sm:p-7 border border-slate-200 space-y-5 sm:space-y-6">
+                        <div class="border-b border-slate-200/80 pb-4">
                             <h3 class="text-sm font-extrabold uppercase tracking-wider text-[#2563EB] mb-2">AI Agents &amp; Coding Tools</h3>
                             <p class="text-sm text-slate-700 leading-relaxed">
                                 LangGraph, LangChain Agents, Hermes Agent, Custom AI Agents, Antigravity, Cursor,
@@ -542,12 +691,15 @@
             </div>
         </section>
 
-        <section id="projects" class="scroll-mt-24 py-16 bg-white border-b border-slate-200/80">
+        <section id="projects" class="scroll-mt-24 py-12 sm:py-16 bg-[#F5F6F8] border-b border-slate-200/80">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
-                    <div>
-                        <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Live Production Work</span>
-                        <h2 class="text-3xl font-extrabold text-[#0F172A] mt-1">Selected Live Platforms</h2>
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-7 sm:mb-10">
+                    <div class="flex items-end justify-between gap-4">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Live Production Work</span>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F172A] mt-1">Selected Live Platforms</h2>
+                        </div>
+                        <span class="sm:hidden text-[11px] font-bold text-[#2563EB] shrink-0">Swipe &rarr;</span>
                     </div>
                     <p class="text-xs sm:text-sm text-slate-600 max-w-md">
                         Public SaaS, EdTech, InsurTech, and enterprise platforms built with engineering teams. Internal
@@ -555,9 +707,9 @@
                     </p>
                 </div>
 
-                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 -mx-4 px-4 pb-2 sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-5 sm:overflow-visible sm:mx-0 sm:px-0 sm:pb-0 no-scrollbar">
                     <a href="https://www.kondesk.com" target="_blank" rel="noopener noreferrer"
-                        class="group rounded-2xl bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] hover:bg-white p-5 transition flex flex-col justify-between">
+                        class="app-touch w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none group rounded-2xl bg-white border border-slate-200 hover:border-[#2563EB] p-5 transition flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">KONZE &bull; SaaS CRM</span>
@@ -573,7 +725,7 @@
                     </a>
 
                     <a href="https://www.konpare.online" target="_blank" rel="noopener noreferrer"
-                        class="group rounded-2xl bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] hover:bg-white p-5 transition flex flex-col justify-between">
+                        class="app-touch w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none group rounded-2xl bg-white border border-slate-200 hover:border-[#2563EB] p-5 transition flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">KONZE &bull; InsurTech</span>
@@ -589,7 +741,7 @@
                     </a>
 
                     <a href="https://konsign.com" target="_blank" rel="noopener noreferrer"
-                        class="group rounded-2xl bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] hover:bg-white p-5 transition flex flex-col justify-between">
+                        class="app-touch w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none group rounded-2xl bg-white border border-slate-200 hover:border-[#2563EB] p-5 transition flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">KONZE &bull; E-Sign SaaS</span>
@@ -605,7 +757,7 @@
                     </a>
 
                     <a href="https://searchmyanzsco.com.au" target="_blank" rel="noopener noreferrer"
-                        class="group rounded-2xl bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] hover:bg-white p-5 transition flex flex-col justify-between">
+                        class="app-touch w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none group rounded-2xl bg-white border border-slate-200 hover:border-[#2563EB] p-5 transition flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">KONZE &bull; Migration Tool</span>
@@ -621,7 +773,7 @@
                     </a>
 
                     <a href="https://ifm360.com" target="_blank" rel="noopener noreferrer"
-                        class="group rounded-2xl bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] hover:bg-white p-5 transition flex flex-col justify-between">
+                        class="app-touch w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none group rounded-2xl bg-white border border-slate-200 hover:border-[#2563EB] p-5 transition flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">TechExtensor &bull; Enterprise PMS</span>
@@ -637,7 +789,7 @@
                     </a>
 
                     <a href="https://getmypolicy.online/" target="_blank" rel="noopener noreferrer"
-                        class="group rounded-2xl bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] hover:bg-white p-5 transition flex flex-col justify-between">
+                        class="app-touch w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none group rounded-2xl bg-white border border-slate-200 hover:border-[#2563EB] p-5 transition flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">Aussizz Group &bull; InsurTech</span>
@@ -653,7 +805,7 @@
                     </a>
 
                     <a href="https://www.aussizzgroup.com/occusearch" target="_blank" rel="noopener noreferrer"
-                        class="group rounded-2xl bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] hover:bg-white p-5 transition flex flex-col justify-between">
+                        class="app-touch w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none group rounded-2xl bg-white border border-slate-200 hover:border-[#2563EB] p-5 transition flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">Aussizz Group &bull; Migration</span>
@@ -669,7 +821,7 @@
                     </a>
 
                     <a href="https://www.ptetutorials.com/" target="_blank" rel="noopener noreferrer"
-                        class="group rounded-2xl bg-[#F5F6F8] border border-slate-200 hover:border-[#2563EB] hover:bg-white p-5 transition flex flex-col justify-between">
+                        class="app-touch w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none group rounded-2xl bg-white border border-slate-200 hover:border-[#2563EB] p-5 transition flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">Aussizz Group &bull; EdTech</span>
@@ -684,7 +836,7 @@
                         <span class="text-xs font-bold text-[#2563EB] mt-4 inline-flex items-center gap-1.5">ptetutorials.com</span>
                     </a>
 
-                    <div class="rounded-2xl bg-[#F5F6F8] border border-slate-200 p-5 flex flex-col justify-between">
+                    <div class="w-[80vw] max-w-[310px] shrink-0 snap-start sm:w-auto sm:max-w-none rounded-2xl bg-white border border-slate-200 p-5 flex flex-col justify-between">
                         <div>
                             <span class="text-[11px] font-bold uppercase tracking-wider text-[#2563EB] block mb-2">Aussizz Group &bull; More Live Portals</span>
                             <h3 class="font-extrabold text-base text-[#0F172A]">EdTech &amp; Voucher Ecosystem</h3>
@@ -889,14 +1041,94 @@
                 </div>
             </div>
         </section>
+
+        <section id="standards" class="scroll-mt-24 py-14 bg-[#F5F6F8] border-t border-slate-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-9">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#2563EB]">Leadership &amp; Standards</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0F172A] mt-1">What Engineering Teams Rely On</h2>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 max-w-md">
+                        Built for global and Indian product standards—combining clean architecture, measurable speed,
+                        and cross-functional ownership.
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200">
+                        <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center text-sm font-extrabold mb-3">01</div>
+                        <h3 class="font-bold text-sm text-[#0F172A] mb-1.5">Scalable Architecture</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Modular React, Next.js, Angular, and Blazor systems with shared UI libraries and clean API contracts.
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200">
+                        <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center text-sm font-extrabold mb-3">02</div>
+                        <h3 class="font-bold text-sm text-[#0F172A] mb-1.5">Measurable Performance</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Core Web Vitals tuning, SSR/SSG, lazy loading, and technical SEO/AEO/GEO backed by real speed metrics.
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200">
+                        <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center text-sm font-extrabold mb-3">03</div>
+                        <h3 class="font-bold text-sm text-[#0F172A] mb-1.5">Team &amp; Code Quality</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            10+ engineers mentored, R&amp;D leadership, and automated quality gates using Jest, Cypress, and CI/CD.
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200">
+                        <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#2563EB] flex items-center justify-center text-sm font-extrabold mb-3">04</div>
+                        <h3 class="font-bold text-sm text-[#0F172A] mb-1.5">AI &amp; Growth Execution</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Practical custom AI agents (LangGraph, LangChain, Hermes Agent) paired with CRM &amp; WhatsApp automation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-14 bg-[#0F172A] text-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-blue-400">Executive Profile &bull; Ahmedabad (IST)</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">
+                        Connect with Rajesh Rajpoot
+                    </h2>
+                    <p class="text-sm text-slate-300 leading-relaxed mt-2.5">
+                        Collaborating across India, Australia, and global time zones on frontend architecture, full-stack
+                        product engineering, and custom AI agent workflows. Reach out directly or save the printable PDF resume.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap gap-3 shrink-0">
+                    <a href="tel:+918488075196"
+                        class="app-touch bg-white/10 hover:bg-white/20 border border-white/20 text-white px-5 py-3 rounded-full text-xs font-bold transition inline-flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-blue-400"></i> +91 8488075196
+                    </a>
+                    <a href="mailto:rajeshrshiv@gmail.com"
+                        class="app-touch bg-[#2563EB] hover:bg-blue-600 text-white px-5 py-3 rounded-full text-xs font-bold transition inline-flex items-center gap-2">
+                        <i class="fa-regular fa-envelope"></i> Email Directly
+                    </a>
+                    <a href="https://wa.me/918488075196" target="_blank" rel="noopener noreferrer"
+                        class="app-touch bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-3 rounded-full text-xs font-bold transition inline-flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp
+                    </a>
+                    <a href="resume.html?print=1"
+                        class="app-touch bg-white text-[#0F172A] hover:bg-slate-100 px-5 py-3 rounded-full text-xs font-bold transition inline-flex items-center gap-2">
+                        <i class="fa-solid fa-file-pdf text-[#2563EB]"></i> Download Resume PDF
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer id="contact" class="scroll-mt-24 bg-[#F5F6F8] border-t border-slate-200 pt-12 pb-8 overflow-hidden">
+    <footer id="contact" class="scroll-mt-24 bg-[#F5F6F8] border-t border-slate-200 pt-12 pb-24 md:pb-8 overflow-hidden">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 pb-8">
                 <div class="flex flex-wrap gap-6 text-xs font-bold text-slate-600">
                     <a href="#companies" class="hover:text-[#2563EB] transition">Companies</a>
-                    <a href="#focus" class="hover:text-[#2563EB] transition">Architecture</a>
+                    <a href="#case-studies" class="hover:text-[#2563EB] transition">Case Studies</a>
                     <a href="#skills" class="hover:text-[#2563EB] transition">Skills</a>
                     <a href="#projects" class="hover:text-[#2563EB] transition">Projects</a>
                     <a href="#work-history" class="hover:text-[#2563EB] transition">Experience</a>
@@ -958,6 +1190,85 @@
         </div>
     </footer>
 
+    <nav aria-label="Mobile App Navigation"
+        class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-lg border-t border-slate-200/90 shadow-[0_-8px_28px_rgba(15,23,42,0.08)] safe-bottom">
+        <div class="grid grid-cols-5 h-16 max-w-md mx-auto">
+            <a href="#top" data-nav-target="top"
+                class="app-tab app-touch flex flex-col items-center justify-center gap-1 text-[10px] font-bold text-[#2563EB]">
+                <i class="fa-solid fa-house text-base"></i>
+                <span>Home</span>
+            </a>
+            <a href="#case-studies" data-nav-target="case-studies"
+                class="app-tab app-touch flex flex-col items-center justify-center gap-1 text-[10px] font-semibold text-slate-500">
+                <i class="fa-solid fa-briefcase text-base"></i>
+                <span>Cases</span>
+            </a>
+            <a href="#projects" data-nav-target="projects"
+                class="app-tab app-touch flex flex-col items-center justify-center gap-1 text-[10px] font-semibold text-slate-500">
+                <i class="fa-solid fa-layer-group text-base"></i>
+                <span>Projects</span>
+            </a>
+            <a href="resume.html"
+                class="app-touch flex flex-col items-center justify-center gap-1 text-[10px] font-semibold text-slate-500">
+                <i class="fa-solid fa-file-lines text-base"></i>
+                <span>Resume</span>
+            </a>
+            <button type="button" onclick="openConnectSheet()"
+                class="app-touch flex flex-col items-center justify-center gap-1 text-[10px] font-semibold text-slate-500">
+                <i class="fa-solid fa-paper-plane text-base text-[#2563EB]"></i>
+                <span>Connect</span>
+            </button>
+        </div>
+    </nav>
+
+    <div id="connect-sheet" class="md:hidden fixed inset-0 z-50 hidden" aria-hidden="true">
+        <div onclick="closeConnectSheet()" class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs"></div>
+        <div class="absolute inset-x-0 bottom-0 bg-white rounded-t-3xl p-5 pb-8 shadow-2xl border-t border-slate-200 safe-bottom">
+            <div class="w-10 h-1 bg-slate-300 rounded-full mx-auto mb-4"></div>
+            <div class="flex items-center justify-between gap-3 pb-4 mb-4 border-b border-slate-100">
+                <div class="flex items-center gap-3">
+                    <img src="Rajesh-Kumar-Rajpoot.png" alt="Rajesh Rajpoot"
+                        class="w-11 h-11 rounded-2xl object-cover object-top border border-slate-200">
+                    <div>
+                        <div class="font-extrabold text-sm text-[#0F172A]">Rajesh Rajpoot</div>
+                        <div class="text-xs text-slate-500 font-medium">+91 8488075196 &bull; Ahmedabad</div>
+                    </div>
+                </div>
+                <button type="button" onclick="closeConnectSheet()" aria-label="Close"
+                    class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="space-y-2.5 text-sm font-bold">
+                <a href="tel:+918488075196"
+                    class="app-touch flex items-center justify-between bg-[#F5F6F8] border border-slate-200 rounded-2xl px-4 py-3 text-[#0F172A]">
+                    <span class="inline-flex items-center gap-3"><i class="fa-solid fa-phone text-[#2563EB]"></i> Call +91 8488075196</span>
+                    <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+                <a href="https://wa.me/918488075196" target="_blank" rel="noopener noreferrer"
+                    class="app-touch flex items-center justify-between bg-emerald-50 border border-emerald-200 rounded-2xl px-4 py-3 text-emerald-900">
+                    <span class="inline-flex items-center gap-3"><i class="fa-brands fa-whatsapp text-emerald-600 text-base"></i> WhatsApp Message</span>
+                    <i class="fa-solid fa-chevron-right text-xs text-emerald-600"></i>
+                </a>
+                <a href="mailto:rajeshrshiv@gmail.com"
+                    class="app-touch flex items-center justify-between bg-[#F5F6F8] border border-slate-200 rounded-2xl px-4 py-3 text-[#0F172A]">
+                    <span class="inline-flex items-center gap-3"><i class="fa-regular fa-envelope text-[#2563EB]"></i> rajeshrshiv@gmail.com</span>
+                    <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
+                </a>
+                <div class="grid grid-cols-2 gap-2.5 pt-1">
+                    <button type="button" onclick="downloadVCard(); closeConnectSheet();"
+                        class="app-touch bg-[#0F172A] text-white rounded-2xl py-3 px-3 text-xs font-bold inline-flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-address-card"></i> Save Contact
+                    </button>
+                    <a href="resume.html?print=1"
+                        class="app-touch bg-[#2563EB] text-white rounded-2xl py-3 px-3 text-xs font-bold inline-flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-file-pdf"></i> Save PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script>
         const btn = document.getElementById('menu-btn');
         const menu = document.getElementById('mobile-menu');
@@ -966,6 +1277,42 @@
             menu.querySelectorAll('a').forEach(link => {
                 link.addEventListener('click', () => menu.classList.add('hidden'));
             });
+        }
+
+        const sheet = document.getElementById('connect-sheet');
+        function openConnectSheet() {
+            if (!sheet) return;
+            sheet.classList.remove('hidden');
+            sheet.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeConnectSheet() {
+            if (!sheet) return;
+            sheet.classList.add('hidden');
+            sheet.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        const appTabs = document.querySelectorAll('.app-tab[data-nav-target]');
+        const sectionTargets = ['top', 'case-studies', 'projects']
+            .map(id => document.getElementById(id))
+            .filter(Boolean);
+        if (appTabs.length && sectionTargets.length && 'IntersectionObserver' in window) {
+            const setActiveTab = (activeId) => {
+                appTabs.forEach(tab => {
+                    const isMatch = tab.dataset.navTarget === activeId;
+                    tab.classList.toggle('text-[#2563EB]', isMatch);
+                    tab.classList.toggle('font-bold', isMatch);
+                    tab.classList.toggle('text-slate-500', !isMatch);
+                    tab.classList.toggle('font-semibold', !isMatch);
+                });
+            };
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) setActiveTab(entry.target.id);
+                });
+            }, { rootMargin: '-35% 0px -55% 0px' });
+            sectionTargets.forEach(el => observer.observe(el));
         }
 
         function downloadVCard() {
