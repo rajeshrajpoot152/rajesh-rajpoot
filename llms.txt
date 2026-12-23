@@ -1,11 +1,11 @@
 # Rajesh Rajpoot
 
-> Principal Full-Stack Architect & Tech Lead in Ahmedabad with 13+ years of experience (since Sep 2012) building web applications, SaaS/CRM products, custom AI agents, and digital growth systems.
+> Principal Full-Stack Architect & Tech Lead in Ahmedabad with 13+ years of experience (Sep 2012 – 2026) building web applications, SaaS/CRM products, custom AI agents, and digital growth systems.
 
 ## Canonical Profile
 - **Name:** Rajesh Rajpoot
 - **Title:** Principal Full-Stack Architect & Tech Lead
-- **Experience:** 13+ Years (13 Years 5 Months active across 9 organizations since Sep 2012)
+- **Experience:** 13+ Years (13 Years 5 Months across 9 organizations, Sep 2012 – 2026)
 - **Location:** Ahmedabad, Gujarat, India
 - **Education:** B.Sc. in IT — Jiwaji University, Gwalior (2011–2013)
 - **Website:** https://rajesh-rajpoot.vercel.app/
@@ -23,8 +23,8 @@
 - **CMS, ERP, DevOps & Testing:** WordPress (Elementor, WooCommerce, ACF), Odoo ERP, Docker, Git / GitHub / Bitbucket, GitHub Actions, Vite / Webpack, Vercel, Jest, Cypress, React Testing Library, Jira
 - **Growth, Marketing & Domains:** SEO / AEO / GEO, Google Ads, Meta Ads, Lead Generation Systems, CRM & WhatsApp Automation, SaaS, EdTech, InsurTech, E-Commerce
 
-## Experience (9 Organizations, Sep 2012 – Present)
-- **Yashvi Global** — Frontend Tech Lead (Oct 2025 – Present, 1 yr 3 mos)
+## Experience (9 Organizations, Sep 2012 – 2026)
+- **Yashvi Global** — Frontend Tech Lead (Oct 2025 – 2026)
 - **TechExtensor** — Frontend Tech Lead (Jan 2025 – Apr 2025, 4 mos) — CRM Admin, SaaS TAB/PMS, IFM360
 - **Synconics Technologies (P) Ltd.** — Frontend Tech Lead (May 2024 – Jun 2024, 2 mos) — Odoo ERP
 - **KONZE** — Team Leader Frontend Developer (Jul 2022 – Apr 2024, 1 yr 10 mos) — CRM Admin, RevuPro.ai, Kondesk, Konpare, Konsign, SearchMyANZSCO

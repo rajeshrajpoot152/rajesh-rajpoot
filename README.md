@@ -6,7 +6,7 @@
 
 ## Mandatory Rules for Any AI Agent
 
-1. **Single Experience Number Only:** Always write **`13+ Years`** (`13 Years 5 Months` active experience across 9 organizations since **Sep 2012**). Never use conflicting or range-based year counts.
+1. **Single Experience Number Only:** Always write **`13+ Years`** (`13 Years 5 Months` experience across 9 organizations, **Sep 2012 – 2026**). Never use conflicting or range-based year counts.
 2. **Natural Human Tone:** Write in plain, direct, senior engineering language. Avoid AI-sounding buzzword strings, filler phrases, or repetitive lists.
 3. **End-to-End Scope:** Highlight full-lifecycle work across **Frontend, Backend & Databases, Custom AI Agents, Digital Marketing, Lead Generation, and Business Growth**.
 4. **Employer-Safe Bio-Data Only:** Keep all copy strictly at senior **Bio-Data, Skills & Work History** level. Never include freelancing pitches, *"Available for Freelance"*, *"Hire Me"*, service packages, pricing (`₹`), agency branding, or client-solicitation CTAs.
@@ -32,7 +32,7 @@
 
 ## 2. Executive Summary (Human Voice)
 
-I have spent **13+ years** (`13 Years 5 Months` active experience since **Sep 2012**) leading frontend and full-stack engineering across 9 IT teams in Ahmedabad. I design SSR/SSG frontends, micro-frontends, REST/GraphQL/WebSocket APIs with `Prisma` and `Drizzle ORM`, stateful AI agents (`LangGraph`, `LangChain Agents`, `Hermes Agent`) with `Antigravity`, `Cursor`, `Codex`, and `ChatGPT`, and technical `SEO / AEO / GEO` growth systems.
+I have spent **13+ years** (`13 Years 5 Months` experience, **Sep 2012 – 2026**) leading frontend and full-stack engineering across 9 IT teams in Ahmedabad. I design SSR/SSG frontends, micro-frontends, REST/GraphQL/WebSocket APIs with `Prisma` and `Drizzle ORM`, stateful AI agents (`LangGraph`, `LangChain Agents`, `Hermes Agent`) with `Antigravity`, `Cursor`, `Codex`, and `ChatGPT`, and technical `SEO / AEO / GEO` growth systems.
 
 ---
 
@@ -53,10 +53,10 @@ I have spent **13+ years** (`13 Years 5 Months` active experience since **Sep 20
 
 ---
 
-## 4. Complete Work History (9 Organizations — Sep 2012 to Present)
+## 4. Complete Work History (9 Organizations — Sep 2012 to 2026)
 
-1. **Yashvi Global** | Frontend Tech Lead | **Oct 2025 – Present (1 yr 3 mos)** | Ahmedabad, Full-time
-   Leading full-stack web delivery (`Next.js`, `React`, `AngularJS`, `Node.js`, `Express`, `PostgreSQL`, `WordPress`, `WooCommerce`), custom AI agent workflows (`LangGraph`, `LangChain Agents`, `Hermes Agent`), and digital growth initiatives across SEO, lead generation, and automation.
+1. **Yashvi Global** | Frontend Tech Lead | **Oct 2025 – 2026** | Ahmedabad, Full-time
+   Led full-stack web delivery (`Next.js`, `React`, `AngularJS`, `Node.js`, `Express`, `PostgreSQL`, `WordPress`, `WooCommerce`), custom AI agent workflows (`LangGraph`, `LangChain Agents`, `Hermes Agent`), and digital growth initiatives across SEO, lead generation, and automation.
 2. **TechExtensor** | Frontend Tech Lead | **Jan 2025 – Apr 2025 (4 mos)** | Ahmedabad, Full-time
    Built enterprise interfaces using `Blazor`, `Syncfusion`, `Form.io`, `AngularJS`, `Angular Material`, `React`, and `Tailwind CSS` across **CRM Admin**, **SaaS TAB/PMS**, **IFM360**, **Basecamp Jobs**, and **BillionActs Web**.
 3. **Synconics Technologies (P) Ltd.** | Frontend Tech Lead | **May 2024 – Jun 2024 (2 mos)** | Ahmedabad, Full-time

@@ -1,6 +1,6 @@
 # AI Playbook: Syncing LinkedIn, Facebook, WhatsApp & Resume
 
-> **For AI Agents:** Read [README.md](./README.md) first. Always use **`13+ Years`** (`13 Years 5 Months` active experience across 9 organizations since Sep 2012) and natural, direct human prose—no AI buzzword filler, no duplicated paragraphs, and **100% employer-safe** (zero freelance pitches or pricing).
+> **For AI Agents:** Read [README.md](./README.md) first. Always use **`13+ Years`** (`13 Years 5 Months` experience across 9 organizations, Sep 2012 – 2026) and natural, direct human prose—no AI buzzword filler, no duplicated paragraphs, and **100% employer-safe** (zero freelance pitches or pricing).
 
 ---
 
@@ -13,7 +13,7 @@ Principal Full-Stack Architect & Tech Lead | 13+ Years Experience | React, Next.
 
 ### About Section (Exact Text — Human Voice)
 ```text
-I have spent 13+ years leading frontend and full-stack engineering across 9 IT teams in Ahmedabad (B.Sc. in IT, since Sep 2012).
+I have spent 13+ years leading frontend and full-stack engineering across 9 IT teams in Ahmedabad (B.Sc. in IT, Sep 2012 – 2026).
 
 I design SSR/SSG frontends, micro-frontends, REST/GraphQL/WebSocket APIs with Prisma and Drizzle ORM, stateful AI agents (LangGraph, LangChain Agents, Hermes Agent) paired with Antigravity, Cursor, Codex, and ChatGPT, and digital growth systems (technical SEO/AEO/GEO, Google & Meta Ads, CRM and WhatsApp automation).
 
@@ -49,15 +49,14 @@ Principal Full-Stack Architect & Tech Lead | 13+ Yrs Exp | Web Systems, Custom A
 ```
 
 ### Intro / Work & Education
-- **Work:** `Frontend Tech Lead at Yashvi Global`
-- **Previous:** `TechExtensor`, `Synconics Technologies`, `KONZE`, `Aussizz Group`, `Synergy Softwares Ltd.`
+- **Previous:** `Yashvi Global`, `TechExtensor`, `Synconics Technologies`, `KONZE`, `Aussizz Group`, `Synergy Softwares Ltd.`
 - **Education:** `B.Sc. in IT — Jiwaji University, Gwalior`
 - **City:** `Ahmedabad, India`
 - **Links:** `https://rajesh-rajpoot.vercel.app` and `https://linkedin.com/in/rajesh-rajpoot`
 
 ### About Paragraph
 ```text
-Principal Full-Stack Architect and Tech Lead with 13+ years of experience (since Sep 2012) building web platforms, SaaS and CRM products, custom AI agents (LangGraph, LangChain, Hermes Agent), and digital growth systems across SEO, paid ads, and CRM automation.
+Principal Full-Stack Architect and Tech Lead with 13+ years of experience (Sep 2012 – 2026) building web platforms, SaaS and CRM products, custom AI agents (LangGraph, LangChain, Hermes Agent), and digital growth systems across SEO, paid ads, and CRM automation.
 ```
 
 ---
@@ -71,7 +70,7 @@ Principal Full-Stack Architect & Tech Lead | 13+ Yrs Exp | Web Systems & AI Agen
 
 ### WhatsApp Quick Intro Message
 ```text
-Hi, I'm Rajesh Rajpoot — Principal Full-Stack Architect & Tech Lead with 13+ years of experience (since Sep 2012, Ahmedabad). I work across full-stack web engineering, custom AI agents (LangGraph, LangChain, Hermes Agent), and digital growth systems.
+Hi, I'm Rajesh Rajpoot — Principal Full-Stack Architect & Tech Lead with 13+ years of experience (Sep 2012 – 2026, Ahmedabad). I work across full-stack web engineering, custom AI agents (LangGraph, LangChain, Hermes Agent), and digital growth systems.
 
 Profile & Experience: https://rajesh-rajpoot.vercel.app
 Resume: https://rajesh-rajpoot.vercel.app/resume
